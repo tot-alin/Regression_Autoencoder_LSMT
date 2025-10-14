@@ -14,6 +14,10 @@
 <img width="566" height="416" alt="grafic_autoencoder" src="https://github.com/user-attachments/assets/fcfeadd0-7d10-45f0-85c0-83be3e98d6bd" />
 
 ## Loss
+<StackPanel>
+  <ScrollViewer Height="200" Background="AntiqueWhite"VerticalAlignment="Top">
+    <StackPanel Spacing="5">
+
 <img width="1000" height="600" alt="loss_fold_1" src="https://github.com/user-attachments/assets/c938355f-a055-4325-92d4-7dd75bf51590" />
 <img width="1000" height="600" alt="loss_fold_2" src="https://github.com/user-attachments/assets/9a7e06d0-1719-4a15-8083-46e15b36ebcb" />
 <img width="1000" height="600" alt="loss_fold_3" src="https://github.com/user-attachments/assets/722ef6e8-a129-4227-b8e6-a5e755a37c24" />
@@ -24,6 +28,11 @@
 <img width="1000" height="600" alt="loss_fold_8" src="https://github.com/user-attachments/assets/b9d3a8d0-0754-4a15-9811-1c9f128585b4" />
 <img width="1000" height="600" alt="loss_fold_9" src="https://github.com/user-attachments/assets/7de764ee-8793-4318-b7c2-9960caa52427" />
 <img width="1000" height="600" alt="loss_fold_10" src="https://github.com/user-attachments/assets/728ecf74-5525-4db7-89c4-6821d6ec4175" />
+			</StackPanel>
+		</ScrollViewer>
+  <TextBlock Text="END" Background="BlueViolet"/>
+</StackPanel>
+
 
 ## Model Performance
 <img width="1000" height="600" alt="model_performance" src="https://github.com/user-attachments/assets/aa5a2376-aeab-404d-be8b-ed9161db356b" />
