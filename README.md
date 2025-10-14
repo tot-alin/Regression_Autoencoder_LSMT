@@ -5,6 +5,13 @@
 ## Multivariate Time Series (MTS)
 
 ## Recursive strategy
+<img width="627" height="203" alt="grafic_dataset" src="https://github.com/user-attachments/assets/080f0909-a584-46e8-9745-1f18a390908c" />
+
+## Time series cross-validation (TSCV)
+<img width="604" height="299" alt="grafic_tscv" src="https://github.com/user-attachments/assets/6128e2a7-665e-4b46-b2ec-c905701b216d" />
+
+## Regressive Encoder-Decoder Model
+<img width="566" height="416" alt="grafic_autoencoder" src="https://github.com/user-attachments/assets/fcfeadd0-7d10-45f0-85c0-83be3e98d6bd" />
 
 ## Loss
 <img width="1000" height="600" alt="loss_fold_1" src="https://github.com/user-attachments/assets/c938355f-a055-4325-92d4-7dd75bf51590" />
@@ -20,8 +27,6 @@
 
 ## Model Performance
 <img width="1000" height="600" alt="model_performance" src="https://github.com/user-attachments/assets/aa5a2376-aeab-404d-be8b-ed9161db356b" />
-
-
 
 ## Forecast
 <img width="1500" height="600" alt="forecast_AUD" src="https://github.com/user-attachments/assets/1d99020b-6f51-4e4a-b780-50990a223b39" />
@@ -40,23 +45,6 @@
 <img width="1500" height="600" alt="forecast_SEK" src="https://github.com/user-attachments/assets/23c4e764-8c59-47de-ba98-9c04bf84d06e" />
 <img width="1500" height="600" alt="forecast_TRY" src="https://github.com/user-attachments/assets/a6a625f6-05f7-49a2-be1e-e5568475ff7d" />
 <img width="1500" height="600" alt="forecast_USD" src="https://github.com/user-attachments/assets/7fafeb95-7bc6-490f-814a-8330feeabd95" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 ## Bibliography
