@@ -7,6 +7,7 @@
 ## Recursive strategy
 
 ## Loss
+![alt text](http://url/to/img.png)
 
 ## Model Performance
 
