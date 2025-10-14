@@ -18,16 +18,46 @@
 <img width="1000" height="600" alt="loss_fold_9" src="https://github.com/user-attachments/assets/7de764ee-8793-4318-b7c2-9960caa52427" />
 <img width="1000" height="600" alt="loss_fold_10" src="https://github.com/user-attachments/assets/728ecf74-5525-4db7-89c4-6821d6ec4175" />
 
-
-
-
-
-
-
-
 ## Model Performance
+<img width="1000" height="600" alt="model_performance" src="https://github.com/user-attachments/assets/aa5a2376-aeab-404d-be8b-ed9161db356b" />
+
+
 
 ## Forecast
+<img width="1500" height="600" alt="forecast_AUD" src="https://github.com/user-attachments/assets/1d99020b-6f51-4e4a-b780-50990a223b39" />
+<img width="1500" height="600" alt="forecast_CAD" src="https://github.com/user-attachments/assets/66e5665a-82dd-470b-b8ba-32cfd545a0f8" />
+<img width="1500" height="600" alt="forecast_CHF" src="https://github.com/user-attachments/assets/18325af0-c334-483c-8de3-8bc66ec0f43e" />
+<img width="1500" height="600" alt="forecast_CZK" src="https://github.com/user-attachments/assets/33fe1815-dff0-4d16-8278-5b93440855bc" />
+<img width="1500" height="600" alt="forecast_DKK" src="https://github.com/user-attachments/assets/aa9f49f6-a0fe-4bb9-b1fa-c5ecb85d97ef" />
+<img width="1500" height="600" alt="forecast_EGP" src="https://github.com/user-attachments/assets/b8148238-8d00-4208-9f29-c1fd9ea20e3e" />
+<img width="1500" height="600" alt="forecast_EUR" src="https://github.com/user-attachments/assets/a2a0cc7d-dce8-4229-91fc-45b30b5a1d3c" />
+<img width="1500" height="600" alt="forecast_GBP" src="https://github.com/user-attachments/assets/783eb517-17c5-4f5a-8831-55f37b5ee86e" />
+<img width="1500" height="600" alt="forecast_HUF" src="https://github.com/user-attachments/assets/546ed93e-1cff-47f1-b9b3-74ec6fd28162" />
+<img width="1500" height="600" alt="forecast_JPY" src="https://github.com/user-attachments/assets/5057fbf8-b2da-47dd-992d-9ad82db4e7e1" />
+<img width="1500" height="600" alt="forecast_MDL" src="https://github.com/user-attachments/assets/2ace9f24-d2a0-455e-ad99-ab443834b643" />
+<img width="1500" height="600" alt="forecast_NOK" src="https://github.com/user-attachments/assets/a0f27585-3c17-42b5-aaae-b4cb92b033ea" />
+<img width="1500" height="600" alt="forecast_PLN" src="https://github.com/user-attachments/assets/dd8d1dc4-9d89-4294-9d2c-c30e9dea69ff" />
+<img width="1500" height="600" alt="forecast_SEK" src="https://github.com/user-attachments/assets/23c4e764-8c59-47de-ba98-9c04bf84d06e" />
+<img width="1500" height="600" alt="forecast_TRY" src="https://github.com/user-attachments/assets/a6a625f6-05f7-49a2-be1e-e5568475ff7d" />
+<img width="1500" height="600" alt="forecast_USD" src="https://github.com/user-attachments/assets/7fafeb95-7bc6-490f-814a-8330feeabd95" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Bibliography
 https://medium.com/data-science/ml-time-series-forecasting-the-right-way-cbf3678845ff
