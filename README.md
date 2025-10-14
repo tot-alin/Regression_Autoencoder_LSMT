@@ -33,10 +33,10 @@ Autoregressive Encoder-Decoder is a hybrid approach that integrates the analytic
 The model addressed in this project is illustrated in the graph below and consists of the three elements of an autoencoder, namely: encoder, compressed data, and decoder. The prediction of this model is a multivariate time series consisting of 7 time steps with 16 predictions per time step, and the input data is also a multivariate time series consisting of 14 time steps with 16 features per time step.
 
 The architecture of the model consists of:
-*Encoder consisting of the input layer and five layers interconnected successively by LSTM recurrent neural networks
-*The compressed state consists of the hidden state, i.e., the cell state on each SLTM layer, and the encoder output (the last step of the SLTM L1 network) multiplied by the number of time steps corresponding to the prediction.
-*The decoder consists of five layers interconnected successively by LSTM recurrent neural networks, of which the last layer, L1, has 16 outputs corresponding to the number of predictions (multivariate time series).
-*Except for layer L1, the rest of the layers may have other waves in terms of the number of outputs.
+* Encoder consisting of the input layer and five layers interconnected successively by LSTM recurrent neural networks
+* The compressed state consists of the hidden state, i.e., the cell state on each SLTM layer, and the encoder output (the last step of the SLTM L1 network) multiplied by the number of time steps corresponding to the prediction.
+* The decoder consists of five layers interconnected successively by LSTM recurrent neural networks, of which the last layer, L1, has 16 outputs corresponding to the number of predictions (multivariate time series).
+* Except for layer L1, the rest of the layers may have other waves in terms of the number of outputs.
 
 <img width="566" height="416" alt="grafic_autoencoder" src="https://github.com/user-attachments/assets/fcfeadd0-7d10-45f0-85c0-83be3e98d6bd" />
 
