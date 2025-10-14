@@ -41,6 +41,7 @@ The architecture of the model consists of:
 <img width="566" height="416" alt="grafic_autoencoder" src="https://github.com/user-attachments/assets/fcfeadd0-7d10-45f0-85c0-83be3e98d6bd" />
 
 ## Loss
+The following graphs show the loss functions resulting from training for each data set obtained from TSCV. The variation in the number of epochs on the X axis is due to the use of the EarlyStopping method, which stops the learning process when the monitored parameters no longer indicate progress. ( val_mean_absolute_percentage_error, în acest caz )  
 
 <img width="1000" height="600" alt="loss_fold_1" src="https://github.com/user-attachments/assets/c938355f-a055-4325-92d4-7dd75bf51590" />
 <img width="1000" height="600" alt="loss_fold_2" src="https://github.com/user-attachments/assets/9a7e06d0-1719-4a15-8083-46e15b36ebcb" />
