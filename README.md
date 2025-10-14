@@ -14,11 +14,45 @@
 
 ## Bibliography
 https://medium.com/data-science/ml-time-series-forecasting-the-right-way-cbf3678845ff
+
 https://www.tigerdata.com/learn/recursive-query-in-sql-what-it-is-and-how-to-write-one
+
 https://www.diva-portal.org/smash/get/diva2:1135425/FULLTEXT01.pdf
+
 https://skforecast.org/0.9.1/user_guides/autoregresive-forecaster
+
 https://medium.com/intuition/statistics-multivariate-time-series-analysis-vma-var-varma-3cb1fbac5553
+
 https://www.geeksforgeeks.org/r-language/multivariate-time-series-modelling-in-r/
-[https://www.google.com/search?q=time+series+cross-validation&sca_esv=7a9ba4e907545bf1&biw=1831&bih=904&sxsrf=AE3TifNbiXL6vRilfD_4eIeMZlYfTvMLnQ%3A1759874229091&ei=tYzlaOq1Bdn-7_UP7NTCqQw&ved=0ahUKEwiq5JiyipOQAxVZ_7sIHWyqMMU4ChDh1QMIEA&uact=5&oq=time+series+crossvalidation&gs_lp=Egxnd3Mtd2l6LXNlcnAiHHRpbWUgc2VyaWVzIGNyb3NzLXZhbGlkYXRpb24yCBAAGIAEGMsBMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIIEAAYFhgKGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB5I87YBUOgMWPCbAXABeAGQAQCYAXGgAc8NqgEEMTkuMbgBA8gBAPgBAZgCFaAC_Q3CAgoQABiwAxjWBBhHwgIFECEYoAHCAgcQIRigARgKwgIEECEYFcICCBAAGIAEGKIEwgIFEAAY7wXCAggQABgTGAcYHpgDAIgGAZAGCJIHBDIwLjGgB-p4sgcEMTkuMbgH-g3CBwQ1LjE2yAca&sclient=gws-wiz-serp](https://www.google.com/search?q=time+series+cross-validation&sca_esv=7a9ba4e907545bf1&biw=1831&bih=904&sxsrf=AE3TifNbiXL6vRilfD_4eIeMZlYfTvMLnQ%3A1759874229091&ei=tYzlaOq1Bdn-7_UP7NTCqQw&ved=0ahUKEwiq5JiyipOQAxVZ_7sIHWyqMMU4ChDh1QMIEA&uact=5&oq=time+series+cross-validation&gs_lp=Egxnd3Mtd2l6LXNlcnAiHHRpbWUgc2VyaWVzIGNyb3NzLXZhbGlkYXRpb24yCBAAGIAEGMsBMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIIEAAYFhgKGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB5I87YBUOgMWPCbAXABeAGQAQCYAXGgAc8NqgEEMTkuMbgBA8gBAPgBAZgCFaAC_Q3CAgoQABiwAxjWBBhHwgIFECEYoAHCAgcQIRigARgKwgIEECEYFcICCBAAGIAEGKIEwgIFEAAY7wXCAggQABgTGAcYHpgDAIgGAZAGCJIHBDIwLjGgB-p4sgcEMTkuMbgH-g3CBwQ1LjE2yAca&sclient=gws-wiz-serp)
 
+https://skforecast.org/0.8.0/user_guides/dependent-multi-series-multivariate-forecasting
 
+https://robjhyndman.com/hyndsight/tscv/
+
+https://docs.h2o.ai/driverless-ai/1-11-lts/docs/userguide/time-series.html
+
+https://www.tigerdata.com/blog/time-series-database-an-explainer
+
+https://en.wikipedia.org/wiki/Time_series_database
+
+https://www.kaggle.com/code/iamleonie/intro-to-time-series-forecasting
+
+https://medium.com/@naveennjn1729/a-quick-introduction-to-time-series-forecasting-b1845beae9b4
+
+https://www.mdpi.com/1424-8220/21/7/2430
+
+https://medium.com/@anusaid/understanding-encoder-decoder-and-autoregressive-models-in-ai-8da6ce9d4901
+
+https://www.geeksforgeeks.org/machine-learning/time-series-analysis-and-forecasting/
+
+https://www.springboard.com/blog/data-science/time-series-forecasting/
+
+https://pub.aimind.so/k-fold-cross-validation-with-keras-191816d22c96
+
+https://www.geeksforgeeks.org/machine-learning/time-series-cross-validation/
+
+https://medium.com/@soumyachess1496/cross-validation-in-time-series-566ae4981ce4
+
+https://lindevs.com/calculate-mean-absolute-percentage-error-using-tensorflow-2
+
+https://neuralbrainworks.com/lstm-seq2seq-tutorial-build-encoder-decoder-models/
