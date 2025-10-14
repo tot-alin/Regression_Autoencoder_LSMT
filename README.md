@@ -7,7 +7,23 @@
 ## Recursive strategy
 
 ## Loss
-![alt text](http://url/to/img.png)
+<img width="1000" height="600" alt="loss_fold_1" src="https://github.com/user-attachments/assets/c938355f-a055-4325-92d4-7dd75bf51590" />
+<img width="1000" height="600" alt="loss_fold_2" src="https://github.com/user-attachments/assets/9a7e06d0-1719-4a15-8083-46e15b36ebcb" />
+<img width="1000" height="600" alt="loss_fold_3" src="https://github.com/user-attachments/assets/722ef6e8-a129-4227-b8e6-a5e755a37c24" />
+<img width="1000" height="600" alt="loss_fold_4" src="https://github.com/user-attachments/assets/2242d84d-90c6-4773-be4d-0d07215b1801" />
+<img width="1000" height="600" alt="loss_fold_5" src="https://github.com/user-attachments/assets/07b12042-8ba7-4851-8356-9fe9a48bdb8c" />
+<img width="1000" height="600" alt="loss_fold_6" src="https://github.com/user-attachments/assets/f0c6c0b5-0e6c-4039-88ae-f5d088e7e5ce" />
+<img width="1000" height="600" alt="loss_fold_7" src="https://github.com/user-attachments/assets/7f119fd5-29c1-4d9b-9258-4151e305c2a8" />
+<img width="1000" height="600" alt="loss_fold_8" src="https://github.com/user-attachments/assets/b9d3a8d0-0754-4a15-9811-1c9f128585b4" />
+<img width="1000" height="600" alt="loss_fold_9" src="https://github.com/user-attachments/assets/7de764ee-8793-4318-b7c2-9960caa52427" />
+<img width="1000" height="600" alt="loss_fold_10" src="https://github.com/user-attachments/assets/728ecf74-5525-4db7-89c4-6821d6ec4175" />
+
+
+
+
+
+
+
 
 ## Model Performance
 
