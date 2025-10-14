@@ -8,16 +8,36 @@ The model's operating concept is based on a recursive strategy, so the data set 
 
 
 ## Time series dataset (TSDB)
+A time series database is a database designed to store, manage, and analyze information collected in chronological order. Each element is associated with a time value, which allows the database to handle the special characteristics of time series data. TSDBs are created for time series such as real-time monitoring, historical analysis and predictive forecasting for applications such as IoT, financial trading and IT infrastructure monitoring.
 
 ## Multivariate Time Series (MTS)
+A multivariate time series (MTS) is a database with two or more variables correlated over the same time interval. This approach indicates the interactions and dependencies between multiple time series, for example, the relationship between temperature, humidity, and energy consumption recorded simultaneously over the same time interval. MTS provides a more comprehensive approach than the isolated analysis of each variable (univariate time series).
 
 ## Recursive strategy
+The recursive strategy refers to the fact that it uses a single model to forecast data one step ahead. At each forecasting stage, the model predicts one step ahead and then the next set of chronologically arranged features (similar to a recursive function) and so on, until the desired forecast horizon is reached. 
+
+For the model in question, a database was created with the form illustrated in the diagram below. In this case, a multivariate time series database was used, and the division was performed with 7 labels, resulting in a 7 x 16 matrix and 17 input features, i.e., a 14 x 16 matrix.
+
 <img width="627" height="203" alt="grafic_dataset" src="https://github.com/user-attachments/assets/080f0909-a584-46e8-9745-1f18a390908c" />
 
 ## Time series cross-validation (TSCV)
+Cross-validation of time series is a method for training and/or validating time series forecasting models. The principle of this approach consists of repeatedly dividing the chronological data into training and validation sets, always keeping the validation set after the training set. As shown in the diagram below, the data set is divided into several folds of increasing size. The case study has 10 sets (folds) and their sizes increase from the first fold, which has a training dataset X(556 x 14 x 16) Y(556 x 14 x 16), validation data set X(15 x 14 x 16) Y( 15 x 14 x 16)  and ending with the last fold, which has the training dataset X( 691 x 14 x 16) Y( 691 x 14 x 16), validation data set X(15 x 14 x 16) Y( 15 x 14 x 16)  
+
 <img width="604" height="299" alt="grafic_tscv" src="https://github.com/user-attachments/assets/6128e2a7-665e-4b46-b2ec-c905701b216d" />
 
 ## Regressive Encoder-Decoder Model
+An autoregressive model is a type of model that automatically makes predictions for the next component in a sequence based on previous inputs in that sequence. Autoregression is a statistical technique used in time series analysis that assumes that the current value of a time series is a function of its previous values. 
+
+Autoregressive Encoder-Decoder is a hybrid approach that integrates the analytical capabilities of autoregressive models into both the encoding and decoding processes.
+
+The model addressed in this project is illustrated in the graph below and consists of the three elements of an autoencoder, namely: encoder, compressed data, and decoder. The prediction of this model is a multivariate time series consisting of 7 time steps with 16 predictions per time step, and the input data is also a multivariate time series consisting of 14 time steps with 16 features per time step.
+
+The architecture of the model consists of:
+*Encoder consisting of the input layer and five layers interconnected successively by LSTM recurrent neural networks
+*The compressed state consists of the hidden state, i.e., the cell state on each SLTM layer, and the encoder output (the last step of the SLTM L1 network) multiplied by the number of time steps corresponding to the prediction.
+*The decoder consists of five layers interconnected successively by LSTM recurrent neural networks, of which the last layer, L1, has 16 outputs corresponding to the number of predictions (multivariate time series).
+*Except for layer L1, the rest of the layers may have other waves in terms of the number of outputs.
+
 <img width="566" height="416" alt="grafic_autoencoder" src="https://github.com/user-attachments/assets/fcfeadd0-7d10-45f0-85c0-83be3e98d6bd" />
 
 ## Loss
