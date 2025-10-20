@@ -41,7 +41,7 @@ The architecture of the model consists of:
 <img width="566" height="416" alt="grafic_autoencoder" src="https://github.com/user-attachments/assets/fcfeadd0-7d10-45f0-85c0-83be3e98d6bd" />
 
 ## Loss
-The following graphs show the loss functions resulting from training for each data set obtained from TSCV. The variation in the number of epochs on the X axis is due to the use of the EarlyStopping method, which stops the learning process when the monitored parameters no longer indicate progress. ( val_mean_absolute_percentage_error, în acest caz )  
+The following graphs show the loss functions resulting from training for each data set obtained from TSCV. The variation in the number of epochs on the X axis is due to the use of the EarlyStopping method, which stops the learning process when the monitored parameters no longer indicate progress. ( val_mean_absolute_percentage_error, in this case )  
 
 <img width="1000" height="600" alt="loss_fold_1" src="https://github.com/user-attachments/assets/c938355f-a055-4325-92d4-7dd75bf51590" />
 <img width="1000" height="600" alt="loss_fold_2" src="https://github.com/user-attachments/assets/9a7e06d0-1719-4a15-8083-46e15b36ebcb" />
@@ -57,9 +57,11 @@ The following graphs show the loss functions resulting from training for each da
 
 
 ## Model Performance
+The diagram below shows the model performance using the validation data for each fold.
 <img width="1000" height="600" alt="model_performance" src="https://github.com/user-attachments/assets/aa5a2376-aeab-404d-be8b-ed9161db356b" />
 
 ## Forecast
+The model predictions made on the test data are shown below. The test data is a composite of the 3 most recent sets of data, in chronological order. The chart below also shows the average percentage error for each test set.
 <img width="1500" height="600" alt="forecast_AUD" src="https://github.com/user-attachments/assets/1d99020b-6f51-4e4a-b780-50990a223b39" />
 <img width="1500" height="600" alt="forecast_CAD" src="https://github.com/user-attachments/assets/66e5665a-82dd-470b-b8ba-32cfd545a0f8" />
 <img width="1500" height="600" alt="forecast_CHF" src="https://github.com/user-attachments/assets/18325af0-c334-483c-8de3-8bc66ec0f43e" />
